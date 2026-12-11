@@ -18,8 +18,7 @@ setup grant alone never buys work.
 ## Resolve the requested changes
 
 With write tools connected, read `get_write_permissions` and the current owned targets.
-With read-only access, explain that writes are not connected and link
-https://tickertrac.com/assistants; save nothing. Use `list_watchlists` for the
+With read-only access, explain that writes are not connected and direct them to Assistant connections in TickerTrac; save nothing. Use `list_watchlists` for the
 intended list, including an empty one; ask when the choice is ambiguous. Read saved versions
 before revising them. Name company/theme relationships explicitly, including their effect
 and rationale. Do not infer links, enable monitoring by default or disable another selection

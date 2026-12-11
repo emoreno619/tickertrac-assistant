@@ -96,7 +96,7 @@ that and the host supports it; errors and incomplete coverage must stay visible.
 Checked October 22, 2026. These describe product support, not a successful run on every host.
 Recheck capabilities in the current session instead of treating this list as an entitlement.
 
-- [OpenAI scheduled tasks](https://learn.chatgpt.com/docs/automations): connected tools and
+- OpenAI scheduled tasks: connected tools and
   skills; local and web execution have different availability requirements.
-- [Claude scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork):
+- Claude scheduled tasks:
   connected tools/plugins, task creation and lifecycle controls; local dependencies matter.

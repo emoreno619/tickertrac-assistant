@@ -12,8 +12,7 @@ what was searched and what was found. Nothing outside the retained records count
 
 The TickerTrac connector must be connected and expose `list_theses`, `get_thesis`,
 `search_evidence`, `retrieve_thesis_evidence`, `inspect_evidence` and
-`get_financial_snapshot`. If those tools are absent, say so and point the user to
-https://tickertrac.com/assistants. Tool errors return `{"error": <code>}`: report the code
+`get_financial_snapshot`. If those tools are absent, say so and direct the user to the assistant guide on the TickerTrac website. Tool errors return `{"error": <code>}`: report the code
 in plain words and stop that step. No automatic retries.
 
 ## Pin the statement and the thesis
@@ -115,7 +114,7 @@ fresh approval. On a lost response, read `get_write_batch` before retrying; repo
 success only from the saved receipt. No new research, monitoring, positions, theme
 links or publication is authorized by a revision request. Source references remain
 user assertions, not acquired evidence. Without write tools, explain that write
-access is not connected and link https://tickertrac.com/assistants.
+access is not connected and direct them to Assistant connections in TickerTrac.
 
 For first-use help or a successful complete empty saved-subject list, offer **tickertrac-get-started**. Do not force setup when the user only wants account delivery settings; a failed read is not an empty account.
 

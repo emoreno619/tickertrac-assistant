@@ -20,8 +20,7 @@ installation may return to a blank chat; a host can expose these as starter prom
 
 1. For unspecified first-use help, call `list_theses({"kind":"all","limit":3})` once. A successful complete
    empty page with no cursor is empty. Authentication errors, unavailable tools and partial reads
-   are not empty accounts: explain the connection problem and offer the connection guide at
-   https://tickertrac.com/assistants. Do not request credentials in chat.
+   are not empty accounts: explain the connection problem and direct them to the assistant guide on the TickerTrac website. Do not request credentials in chat.
 2. If there are saved subjects, offer one by its returned label or a new idea. Do not list every
    holding merely to onboard. Follow a cursor only if the user wants a subject not yet listed.
    A subject without an immutable version needs completion, not an evidence review of a guessed version.
@@ -56,7 +55,7 @@ concrete follow-up about what would change their mind if the idea is thin; accep
 A future-event idea can be valid even when past evidence cannot test it yet.
 
 When the user asks to save, use **tickertrac-setup**. Read-only access can draft and read; it cannot
-prepare or apply writes. Show their full copyable draft and offer https://app.tickertrac.com/onboarding/thesis (company) or https://app.tickertrac.com/themes (theme), or explain the optional explicit write connection when
+prepare or apply writes. Show their full copyable draft and direct them to Create a thesis in TickerTrac, where they can choose a company or an investment theme, or explain the optional explicit write connection when
 needed, preserving the draft in chat. Never request secrets or silently upgrade permissions.
 Check current applicable permissions, select the intended watchlist, show the complete proposal
 including monitoring consequences, and obtain exact approval through the supported path. Theme

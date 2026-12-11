@@ -19,8 +19,7 @@ have different owners and controls; never imply that one enables or pauses the o
 - **Ambiguous “send me updates”:** ask whether the user wants TickerTrac email/phone updates
   or a recurring review in this assistant. Do not enable several channels by assumption.
 
-The connector must expose the necessary tools. If absent, say what is missing and link
-https://app.tickertrac.com/assistants or the returned settings URL. Never invent tool calls,
+The connector must expose the necessary tools. If absent, say what is missing and direct the user to Assistant connections in TickerTrac. Never invent tool calls,
 read private records through another account, or report a planned action as completed.
 
 ## Inspect and explain

@@ -11,10 +11,8 @@ your reading of the evidence is interpretation, never a saved judgment.
 
 ## Check the connection first
 
-The TickerTrac connector must be connected (hosted `https://api.tickertrac.com/mcp` or the
-local connector) and expose at least `list_theses`, `get_thesis`, `get_changes` and
-`inspect_evidence`. If those tools are absent, say so and point the user to
-https://tickertrac.com/assistants. Do not describe theses or changes you did not read.
+The TickerTrac connector must be connected (hosted or local) and expose at least `list_theses`, `get_thesis`, `get_changes` and
+`inspect_evidence`. If those tools are absent, say so and direct the user to the assistant guide on the TickerTrac website. Do not describe theses or changes you did not read.
 
 Every result carries `coverage` (`complete`, `partial` or `unavailable` with a `note`),
 `as_of`, `truncated` and `next_cursor`. A tool error returns `{"error": <code>}`; report the
@@ -137,7 +135,7 @@ fresh approval. On a lost response, read `get_write_batch` before retrying; repo
 success only from the saved receipt. No new research, monitoring, positions, theme
 links or publication is authorized by a revision request. Source references remain
 user assertions, not acquired evidence. Without write tools, explain that write
-access is not connected and link https://tickertrac.com/assistants.
+access is not connected and direct them to Assistant connections in TickerTrac.
 
 If `list_theses` succeeds with a complete empty result, use **tickertrac-get-started**: offer a company, broader idea or worked example instead of ending with “no theses.” A connection failure is not an empty account.
 
