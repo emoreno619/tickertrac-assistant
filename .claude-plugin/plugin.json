@@ -1,7 +1,7 @@
 {
   "name": "tickertrac-assistant",
   "displayName": "TickerTrac",
-  "version": "1.17.1",
+  "version": "1.17.2",
   "description": "Draft a company thesis or investment theme, approve saving and monitoring in chat, and review historical evidence against it. Or start with a sourced example.",
   "author": {
     "name": "TickerTrac",
