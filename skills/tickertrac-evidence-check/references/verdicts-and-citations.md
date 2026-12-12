@@ -28,22 +28,20 @@ named period and the comparison holds without computing anything the record does
 
 ## Report shape
 
-```
-Statement checked: "<the user's sentence>"
-Thesis: <label> (company:7:ACME, version 3). Status of the statement in the saved thesis: saved as expectation "<component>" / stated now, not in the saved thesis.
+Use these fields in the report. The sample below illustrates a partial finding.
 
-Verdict (my reading, not saved): partial — different period.
+**Statement checked.** Repeat the user's sentence verbatim. Name the saved thesis, its identifier and version. Say whether the statement appears in a saved expectation or was first stated in this conversation.
 
-Evidence
-1. Filing passage, 10-Q "Acme Robotics" section "Backlog" (event 2026-08-05, published 2026-08-05, observed 2026-08-06):
-   "<exact passage text>"
-   Locator: <source_locator>; artifact version <artifact_version_id>, segment <segment_id>; offsets <segment_char_start>–<segment_char_end>.
-   Authority: unassessed source passage.
-2. Saved signal alert:502 "<title>" (detected 2026-10-09): TickerTrac judgment contradict, materiality uncertain. Summary (TickerTrac's words): "<summary>". Quote: unavailable (<reason>). Open: <app_url>.
+**Verdict (my reading, not saved).** Partial. In this example, the filing covers a different period from the one the user asked about.
 
-Searched: retrieve_thesis_evidence "robotics backlog" (filings, 2025-10-12 to 2026-10-12, 5 of 12 passages scanned, not truncated); search_evidence "backlog" (2026-09-12 to 2026-10-12).
-Not covered: <windows, scopes or pages not searched; or "nothing">.
-```
+**Evidence**
+
+1. Identify the filing, section and event, publication and observation dates. Quote the exact returned passage. Include the source locator, artifact version, segment identifier and character offsets. Label an unassessed source passage as such.
+2. For a saved signal, identify its alert and detection date. Give the saved relationship and materiality. Attribute the summary to TickerTrac. If the source quote is unavailable, give the returned reason and the workspace link.
+
+**Searched.** List the actual searches, their queries, scopes, windows, passage counts and truncation status.
+
+**Not covered.** Name omitted windows, scopes or pages, or write “nothing” when the stated search was complete.
 
 Rules:
 

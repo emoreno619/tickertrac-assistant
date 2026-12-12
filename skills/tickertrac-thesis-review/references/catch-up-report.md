@@ -2,29 +2,25 @@
 
 One section per thesis, most material first. Keep the saved words; keep your reading apart.
 
-```
-## <label> (company:7:ACME, version 3)
-Window: 2026-10-05T00:00Z to 2026-10-12T00:00Z (detection time). Read as of <as_of>.
-Coverage: partial. <coverage.note verbatim>. Latest check <latest_check_at>; monitoring <monitoring_state>.
+### Acme Robotics · Company thesis · Version 3
 
-Saved signals: 1 support (1 material), 1 contradict (uncertain), 1 neutral (immaterial).
+This illustrative outline shows what belongs in each section. Fill it from the returned records.
 
-Support
-- <title> (<source>, detected <detected_at>) — materiality: material. <summary>. Open: <app_url>
-  Quote (event <event_at>, published <published_at>): "<excerpt text>" — <source_locator>
+**Review window.** Give the subject identifier, the detection window and the time the records were read.
 
-Contradict
-- <title> (<source>, detected <detected_at>) — materiality: uncertain. <summary>. Open: <app_url>
-  Quote: unavailable (<reason from coverage.note>).
+**Coverage.** Quote the returned coverage note. Include the latest check and monitoring status.
 
-Neutral
-- <title> … (not inspected)
+**Saved signals.** For example, one support signal (material), one contradict signal (uncertain) and one neutral signal (immaterial). Report actual counts for the selected window. For each relationship, give the individual items in descending materiality.
 
-Saved thesis components touched: expectation "Backlog grows at least 20% a year" (support item above).
+- **Support.** Give the title, source, detection date, saved summary and workspace link. Quote any inspected passage verbatim with its locator, event date and publication date.
+- **Contradict.** Give the same fields. If the quote is unavailable, give the returned reason.
+- **Neutral.** Identify any items left uninspected.
 
-My reading (not saved): <one or two sentences of interpretation, or "none">.
-Not covered: <further pages, windows beyond the cap, theses left out, or "nothing">.
-```
+**Saved thesis components touched.** Quote the saved expectation or assumption and identify the relevant signal.
+
+**My reading (not saved).** Give one or two sentences of interpretation, or write “none.”
+
+**Not covered.** List any omitted theses, pages or windows. Write “nothing” when coverage is complete for the stated review.
 
 Rules the shape enforces:
 

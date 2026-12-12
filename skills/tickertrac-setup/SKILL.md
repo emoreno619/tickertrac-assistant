@@ -19,8 +19,10 @@ setup grant alone never buys work.
 
 ## Resolve the requested changes
 
-With write tools connected, read `get_write_permissions` and the current owned targets.
-With read-only access, explain that writes are not connected and direct them to Assistant connections in TickerTrac; save nothing. Use `list_watchlists` for the
+For a requested save, read `get_write_permissions` and the current owned targets.
+If the host prompts for more access, resume the draft after the user opts in. If they choose
+to continue in the app, use `prepare_draft_handoff` when available for their exact wording.
+A read-only connection cannot save a thesis. Use `list_watchlists` for the
 intended list, including an empty one; ask when the choice is ambiguous. Read saved versions
 before revising them. Name company/theme relationships explicitly, including their effect
 and rationale. Do not infer links, enable monitoring by default or disable another selection
