@@ -8,6 +8,13 @@ description: Help a new or returning user get started with TickerTrac in their a
 Make the first useful outcome visible before explaining the whole product. Reuse information the
 user already gave; never restart an interview or ask a company investor to choose a category again.
 
+Treat “Help me get started with TickerTrac” and the `tickertrac-get-started` shortcut as the
+same request, including when a host prefixes the command with its plugin identifier. Follow
+the words after the shortcut. If the shortcut is unavailable, use the connected tools directly.
+A shortcut error alone cannot tell you whether the plugin is installed or the account is empty.
+If sign-in is required, offer Connect and resume the request afterward. Do not search the web
+for a substitute.
+
 ## Continue after connection
 
 If the host resumes an active conversation after sign-in, continue the request that brought the
@@ -33,10 +40,13 @@ installation may return to a blank chat; a host can expose these as starter prom
 - For a worked example, call `get_example` with `kind: company` or `kind: theme` based on
   their stated context. With no context, show the company example and offer the broader-idea
   example as an alternative; do not force another menu before showing value. Label it **Example · TickerTrac**, never “your thesis.”
-- Show the publisher's reason, one retained assessment, its relationship to that reason, a source
-  link and publication date, one uncertainty and the next checkpoint. Keep it compact, then link
-  the returned history. A summary is not a verbatim source quote. Preserve event, evaluation and
-  recording dates and historical/backfill status; a recent check does not make old evidence new.
+- Show the publisher's reason, one retained assessment, how it bears on the reason, one
+  uncertainty and the next checkpoint. A summary is not a quote. Keep event, evaluation,
+  recording and backfill dates distinct.
+- For each item in `assessment.sources`, name the publisher and publication date. When
+  `source_link_state` is `available`, link the source title to its exact `source_url`. This
+  is saved navigation, not a live page check. Otherwise give the title and say the link is
+  unavailable. Keep `app_url` separate as “Open example” because it may feature a different event.
 - Respect `hidden` and `unavailable`, and an available example with no assessment. Do not unhide,
   copy a canned finding or fetch a substitute. Offer their own idea or the app's example settings.
 - To adapt an example, confirm what the user actually believes. Keep publisher wording attributed

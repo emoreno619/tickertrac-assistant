@@ -4,9 +4,9 @@ Connect your TickerTrac account and ask **“Show me a sourced example”** or *
 
 ## Getting started
 
-Install the plugin, choose Connect and sign in to TickerTrac. Start a conversation or return to the request you were making. The connection is configured for you. Read access lets you draft in chat and inspect saved research. A free TickerTrac account can monitor one company.
+Install the plugin, choose Connect and sign in to TickerTrac. Type **“Help me get started with TickerTrac.”** You can use this sentence even if a slash command is unavailable. Read access lets you draft in chat and inspect saved research. A free TickerTrac account can monitor one company.
 
-When you want to save, review the exact wording, company links and monitoring choices. You can opt into approving setup in chat or finish in TickerTrac. Adding a supported company may import up to 90 days of public news in the background. After saving, you can see the historical findings for that version. Starting an eligible company replay or first theme news review requires a separate confirmation showing the proposed work and allowance.
+To save through the assistant, allow saved-record changes when prompted. Review the exact wording, company links and monitoring choices. You can opt into approving setup in chat or finish in TickerTrac. Adding a supported company may import up to 90 days of public news in the background. After saving, you can see the historical findings for that version. Starting an eligible company replay or first theme news review requires a separate confirmation showing the proposed work and allowance.
 
 ## Things to try
 
